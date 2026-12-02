@@ -7,4 +7,4 @@ class TestHomePage(SimpleTestCase):
 
     def test_hello_page_message(self):
         response = self.client.get(reverse('hello'))
-        self.assertContains(response, 'Hello! This is a Django app on GCP!')
+        self.assertContains(response, 'Hello GCP via GitHub Actions!!!')
